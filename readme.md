@@ -1,0 +1,1 @@
+Manter o arquivo "vinculos.txt" na mesma pasta
